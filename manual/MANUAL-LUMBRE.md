@@ -727,6 +727,6 @@ Nunca mandes por correo la contraseña de tu bróker ni tu token de Telegram. Na
 
 ---
 
-SMALLCAP MARKET SYSTEMS LLC · 5830 E 2nd St, Ste 7000 #31660, Casper, Wyoming 82609, Estados Unidos de América · info@mariomaldonado.com · mariomaldonado.com
+SMALLCAP MARKET SYSTEMS LLC · 30 N Gould St Ste R, Sheridan, Wyoming 82801, Estados Unidos de América · info@mariomaldonado.com · mariomaldonado.com
 
 Contenido educativo e informativo sobre el funcionamiento del software. No constituye asesoría financiera, de inversión, legal ni fiscal, ni una recomendación para comprar o vender ningún valor.
