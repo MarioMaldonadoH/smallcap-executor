@@ -47,8 +47,8 @@ El capítulo 15 está escrito para ese asistente: le dice cómo guiarte, qué no
 |---|---|
 | Windows | Windows 10 u 11 de 64 bits. No hay versión para Mac ni para Linux. |
 | Plataforma de operación | DAS Trader Pro instalado y abierto en la misma computadora. LUMBRE manda las órdenes a través de él. Dentro del programa lo verás escrito como **BROKER**. |
-| Acceso API | Tu bróker tiene que habilitar el acceso por API de tu plataforma. Se le pide a él: escríbele a su soporte, pregunta el costo y pide también la documentación. Nosotros no lo activamos ni lo cobramos. |
-| Bróker compatible | Cualquier bróker que te dé DAS Trader Pro y te active el acceso por API. El bróker lo eliges tú: no recomendamos ninguno ni recibimos pago de ninguno. |
+| Acceso API | LUMBRE se conecta por el API de DAS Trader Pro (en las listas de precios aparece como **CMD API**). Se solicita a DAS una vez que tu cuenta con el bróker está abierta, y tiene un costo mensual. Nosotros no lo activamos ni lo cobramos. |
+| Bróker compatible | Cualquier bróker que trabaje con DAS Trader Pro. El bróker lo eliges tú: no recibimos pago de ninguno. |
 | Ventas en corto | LUMBRE abre operaciones en corto. Tu cuenta tiene que permitirlas y tu bróker tiene que ofrecer el préstamo de acciones (*locates*) dentro de DAS Trader Pro. Las condiciones y el costo los fija él. |
 | Cuenta de corretaje | Tuya y a tu nombre. El programa no opera cuentas de terceros. |
 | Elegibilidad | La que firmas en la Declaración de Elegibilidad: residencia habitual en México, no ser ciudadano ni residente de Estados Unidos ni «U.S. Person», ser mayor de edad y usar capital que puedas permitirte perder. |
