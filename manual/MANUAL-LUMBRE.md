@@ -290,13 +290,13 @@ Es información del pasado. No es una promesa ni una recomendación.
 
 ### Por estrategia
 
-Las operaciones reales del maestro, separadas por estrategia y solo de las que trae tu plan. Una fila por estrategia, en orden alfabético.
+Las operaciones reales de la cuenta del maestro, separadas por estrategia y solo de las que trae tu plan. Una fila por estrategia, en orden alfabético. Solo se cuentan las que el sistema puede comprobar que ejecutó el bot de principio a fin; las que tuvieron órdenes manuales o no se pueden verificar quedan fuera. Debajo de la tabla dice el periodo que cubre. Una estrategia con menos de 20 operaciones lleva un asterisco (*): son pocas para sacar conclusiones.
 
 | Columna | Qué dice |
 |---|---|
 | **Trades** | Cuántas operaciones cerró el maestro con esa estrategia. |
 | **% ganadoras** | Qué parte de esas operaciones terminó en ganancia. |
-| **Promedio** | El resultado promedio por operación, en % del precio de entrada. |
+| **Prom. bruto** | El resultado promedio por operación, en % del precio de entrada, antes de comisiones, locates y deslizamiento. |
 | **Prom. ganadora / Prom. perdedora** | Cuánto ganó en promedio cuando ganó y cuánto perdió cuando perdió. |
 | **Mejor / Peor** | La mejor y la peor operación. |
 | **Por stop / Al cierre** | Cuántas salieron porque tocaron el stop y cuántas se cerraron al final del día. |
@@ -304,7 +304,7 @@ Las operaciones reales del maestro, separadas por estrategia y solo de las que t
 
 *Ejemplo:* una fila con Trades 20, % ganadoras 60.0%, Prom. ganadora +20.00% y Prom. perdedora −25.00% quiere decir que 12 de 20 ganaron alrededor de 20% y 8 perdieron alrededor de 25%. Con eso tú decides si la pones en AUTO, con cuánto banco y con qué stop (capítulos 7 y 8).
 
-Son resultados de la cuenta del maestro, antes de comisiones y locates. Los tuyos pueden ser distintos por precio de entrada, tamaño, stop y costos. No es una promesa ni una recomendación.
+Son resultados pasados de la cuenta del maestro, brutos. No son tus resultados ni los de otros suscriptores, y «% ganadoras» no es la probabilidad de que tus operaciones ganen: tu entrada, tu hora de ejecución, tu tamaño, tu stop y tus costos son distintos. Puedes perder todo el capital que asignes, y más en ventas en corto. No es una promesa ni una recomendación. Aplican el Aviso de Riesgo (§11) y la Declaración de No Asesoría (§6) que aceptaste.
 
 ### «Set and forget»: dejarlo trabajando en 6 pasos
 
