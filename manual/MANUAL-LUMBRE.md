@@ -159,6 +159,8 @@ Los seis: contrato de licencia, términos y condiciones, aviso de riesgo, declar
 
 Si publicamos una versión nueva de los documentos, el programa te los vuelve a mostrar al abrir. Aceptar la versión vigente es condición para conectar.
 
+Una vez firmados, cada vez que abres el programa sale un cuadro amarillo, «Recordatorio de riesgo», con lo esencial de lo que aceptaste. Ciérralo con **Entendido**. No detiene nada: el programa arranca y opera igual mientras el cuadro está abierto. El programa guarda cuándo se mostró y cuándo lo cerraste.
+
 ---
 
 ## 4. Activar tu licencia
