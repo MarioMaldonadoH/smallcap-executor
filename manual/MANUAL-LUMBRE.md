@@ -193,13 +193,7 @@ El plan se aplica al arrancar. Después de reabrir, el título de la ventana dic
 
 ### Una computadora por licencia
 
-Si al activar ves **«No se pudo activar la licencia. max_machines_reached»**, la clave ya está registrada en otra computadora.
-
-![Error No se pudo activar la licencia, max_machines_reached](img/14-error-otra-maquina.png)
-
-*Este mensaje significa «esta clave ya se activó en otro equipo».*
-
-No se arregla desde el programa. Escribe a `info@mariomaldonado.com` desde el correo con el que compraste, di que cambiaste de equipo y espera la respuesta antes de volver a intentar. También pasa si reinstalas Windows o cambias piezas grandes del equipo.
+La licencia funciona en una computadora a la vez. Si cambias de equipo, reinstalas Windows o cambias piezas grandes, activa con tu misma clave en la computadora nueva: entra sola y la anterior queda desactivada. No hay límite de cambios y no tienes que escribir a soporte.
 
 ---
 
@@ -250,7 +244,7 @@ Aquí vive tu suscripción. **Dónde:** Menú → Datos / Setup → **Set&Forget
 
 La primera vez pide el **usuario y la contraseña de suscriptor** que llegaron en tu correo de compra. No son los de tu bróker ni tu clave de licencia. Después el programa recuerda la sesión.
 
-Tiene tres pestañas.
+Tiene cuatro pestañas.
 
 ### Mi cuenta
 
@@ -293,6 +287,24 @@ Tu contrato fija un **número** de estrategias del catálogo vigente, no una lis
 - **Histórico del maestro:** día por día, en porcentaje. Nunca importes ni tamaños.
 
 Es información del pasado. No es una promesa ni una recomendación.
+
+### Por estrategia
+
+Las operaciones reales del maestro, separadas por estrategia y solo de las que trae tu plan. Una fila por estrategia, en orden alfabético.
+
+| Columna | Qué dice |
+|---|---|
+| **Trades** | Cuántas operaciones cerró el maestro con esa estrategia. |
+| **% ganadoras** | Qué parte de esas operaciones terminó en ganancia. |
+| **Promedio** | El resultado promedio por operación, en % del precio de entrada. |
+| **Prom. ganadora / Prom. perdedora** | Cuánto ganó en promedio cuando ganó y cuánto perdió cuando perdió. |
+| **Mejor / Peor** | La mejor y la peor operación. |
+| **Por stop / Al cierre** | Cuántas salieron porque tocaron el stop y cuántas se cerraron al final del día. |
+| **Desde** | La fecha de la primera operación contada. |
+
+*Ejemplo:* una fila con Trades 20, % ganadoras 60.0%, Prom. ganadora +20.00% y Prom. perdedora −25.00% quiere decir que 12 de 20 ganaron alrededor de 20% y 8 perdieron alrededor de 25%. Con eso tú decides si la pones en AUTO, con cuánto banco y con qué stop (capítulos 7 y 8).
+
+Son resultados de la cuenta del maestro, antes de comisiones y locates. Los tuyos pueden ser distintos por precio de entrada, tamaño, stop y costos. No es una promesa ni una recomendación.
 
 ### «Set and forget»: dejarlo trabajando en 6 pasos
 
@@ -627,7 +639,7 @@ Tu licencia y tu configuración sobreviven a la actualización. Si algo se perdi
 | «No se detectó el BROKER en esta máquina» | La plataforma del bróker no está abierta o aún está arrancando. | Ábrela, inicia sesión y pulsa **Reintentar**. Para solo mirar: **Entrar en PAPER MODE**. |
 | El título dice «CENTINELA — Trial» | No hay licencia activa. | Capítulo 4. |
 | Activé y sigo sin ver mi plan | El plan se carga al arrancar. | Cierra el programa por completo y ábrelo otra vez. |
-| «max_machines_reached» | La clave ya está activada en otra computadora. | Escribe a soporte (capítulo 16). |
+| «max_machines_reached» | Versión vieja del servidor de licencias (ya no debería salir). | Vuelve a intentar la activación; si sigue, escribe a soporte (capítulo 16). |
 | No puedo marcar las casillas de los documentos | Se habilitan al final del texto. | Baja hasta abajo en cada pestaña. |
 | Franja naranja «PAPER MODE» | No hay conexión con el bróker. | Menú → Conectar → tus credenciales → Guardar & Conectar. |
 | «PAUSA activa — las alertas se muestran pero NO se envían al broker» | Conectaste con Guardar & Pause. | Menú → Conectar → Guardar & Conectar. |
