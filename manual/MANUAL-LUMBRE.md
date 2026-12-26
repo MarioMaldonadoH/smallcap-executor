@@ -205,7 +205,7 @@ La licencia funciona en una computadora a la vez. Si cambias de equipo, reinstal
 
 ![Pantalla principal de LUMBRE con números sobre cada zona](img/15-pantalla-principal.png)
 
-*La pantalla principal en PAPER MODE.*
+*La pantalla principal en PAPER MODE. Los nombres de las estrategias, las alertas y las cifras van tapados.*
 
 | # | Dónde | Qué es |
 |---|---|---|
@@ -214,7 +214,7 @@ La licencia funciona en una computadora a la vez. Si cambias de equipo, reinstal
 | 3 | Casilla **ONLY AUTO** | Oculta las estrategias que tienes en manual. Solo cambia lo que ves; las alertas se procesan igual. |
 | 4 | Texto verde **AUTO-CONECTADO** | El programa está recibiendo alertas. |
 | 5 | Reloj | Hora del Este (ET) y estado del mercado: MARKET OPEN, AFTER-HOURS, etc. |
-| 6 | Tarjeta | Una por estrategia de tu plan. La cifra de al lado (por ejemplo 13.3K) es el banco de esa estrategia. |
+| 6 | Tarjeta | Una por estrategia de tu plan. La cifra de al lado es el banco de esa estrategia (2K quiere decir 2,000 dólares). En esta foto va tapada. |
 | 7 | Botón **Acciones** | Lo que puedes hacer con esa estrategia o con un símbolo (capítulo 9). |
 | 8 | Botón naranja **AUTO** | Enciende o apaga el automático de esa estrategia. |
 | 9 | Ventana **Posiciones y Órdenes Activas** | Pestañas Posiciones, Órdenes Abiertas y Trades del Día, con botones Cancel, Cerrar, Cancel+Cerrar, RANGE, TRAIL y PLAN. |
@@ -270,7 +270,7 @@ Tiene cuatro pestañas.
 
 ![Pestaña Mi plan de Set & Forget](img/19-sf-mi-plan.png)
 
-*Pestaña «Mi plan». El maestro, las estrategias y el leaderboard aparecen tapados.*
+*Pestaña «Mi plan». El maestro, las estrategias, el banco contratado y el leaderboard aparecen tapados.*
 
 | Dónde | Qué dice |
 |---|---|
@@ -333,7 +333,7 @@ Para parar todo en cualquier momento: **Menú → Conectar → Guardar & Pause**
 
 ![Ventana Configuración del BROKER](img/21-configuracion.png)
 
-*Aquí decides cuánto riesgo asumes. Estos ajustes son tuyos; nosotros no los tocamos ni sugerimos valores.*
+*Aquí decides cuánto riesgo asumes. Estos ajustes son tuyos; nosotros no los tocamos ni sugerimos valores. En la foto, las cifras del plan van tapadas y el 200 de la pérdida diaria es un ejemplo, no una recomendación.*
 
 | Dónde (texto exacto) | Qué controla |
 |---|---|
@@ -370,9 +370,9 @@ Una estrategia marcada como **exenta** puede repetir un símbolo que otra ya ope
 
 ![Ventana Strategies con la lista de estrategias](img/26-strategies.png)
 
-*Una fila por estrategia de tu plan (nombres tapados).*
+*Una fila por estrategia de tu plan (nombres tapados). Las cifras son de ejemplo, no una recomendación.*
 
-Cada fila muestra el banco de esa estrategia (10K = 10,000), el stop en porcentaje y la salida (por ejemplo `30/EOD` = stop de 30% y salida al cierre) y el botón **AUTO**.
+Cada fila muestra el banco de esa estrategia (2K = 2,000), el stop en porcentaje y la salida (por ejemplo `25/EOD` = stop de 25% y salida al cierre) y el botón **AUTO**.
 
 | Dónde | Qué hace |
 |---|---|
@@ -386,11 +386,11 @@ Cada fila muestra el banco de esa estrategia (10K = 10,000), el stop en porcenta
 
 ### Ajustar una estrategia
 
-Haz clic sobre el texto del stop y la salida de una fila (por ejemplo `30/EOD`). Se abre su cuadro de ajuste.
+Haz clic sobre el texto del stop y la salida de una fila (por ejemplo `25/EOD`). Se abre su cuadro de ajuste.
 
 ![Cuadro de ajuste de una estrategia](img/27-ajuste-estrategia.png)
 
-*Ajuste individual (nombre tapado).*
+*Ajuste individual (nombre tapado). Las cifras son de ejemplo, no una recomendación.*
 
 | Campo | Qué hace |
 |---|---|
